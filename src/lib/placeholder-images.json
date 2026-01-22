@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A festive event with people mingling and lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1668398188477-89a80f53d17b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwYXJ0eSUyMGNlbGVicmF0aW9ufGVufDB8fHx8MTc2ODk4NDcxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "party celebration"
+    },
+    {
+      "id": "birthday-1",
+      "description": "A birthday cake with candles.",
+      "imageUrl": "https://images.unsplash.com/photo-1589218909732-f304d13fbf2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmlydGhkYXklMjBjYWtlfGVufDB8fHx8MTc2OTA1NzY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "birthday cake"
+    },
+    {
+      "id": "wedding-1",
+      "description": "A beautiful wedding arch decorated with flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1523369579000-4ec0fe04db44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3ZWRkaW5nJTIwY2VyZW1vbnl8ZW58MHx8fHwxNzY5MDU2NjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding ceremony"
+    },
+    {
+      "id": "holi-1",
+      "description": "People throwing colored powder during Holi festival.",
+      "imageUrl": "https://images.unsplash.com/photo-1617173315663-a6f63e72634e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob2xpJTIwZmVzdGl2YWx8ZW58MHx8fHwxNzY5MDU3Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "holi festival"
+    },
+    {
+      "id": "diwali-1",
+      "description": "Diyas lit up for Diwali.",
+      "imageUrl": "https://images.unsplash.com/photo-1666638787374-19795b11e87f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkaXdhbGklMjBsYW1wc3xlbnwwfHx8fDE3NjkwNTc2OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diwali lamps"
+    },
+    {
+      "id": "christmas-1",
+      "description": "A decorated Christmas tree with presents.",
+      "imageUrl": "https://images.unsplash.com/photo-1602521879046-b994fcd56190?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaHJpc3RtYXMlMjB0cmVlfGVufDB8fHx8MTc2ODk3MDE1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "christmas tree"
+    },
+    {
+      "id": "corporate-1",
+      "description": "A corporate conference room setup.",
+      "imageUrl": "https://images.unsplash.com/photo-1714974528737-3e6c7e4d11af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3Jwb3JhdGUlMjBtZWV0aW5nfGVufDB8fHx8MTc2OTA1NzY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate meeting"
+    },
+    {
+      "id": "sangeet-1",
+      "description": "People dancing at a sangeet ceremony.",
+      "imageUrl": "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjB3ZWRkaW5nfGVufDB8fHx8MTc2ODk4NDY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian wedding"
+    },
+    {
+      "id": "new-year-1",
+      "description": "Fireworks over a city skyline for New Year's.",
+      "imageUrl": "https://images.unsplash.com/photo-1725302718031-e85cdfdeebaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaXJld29ya3MlMjBjaXR5fGVufDB8fHx8MTc2OTA1NzY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fireworks city"
+    },
+    {
+      "id": "baby-shower-1",
+      "description": "Decorations for a baby shower.",
+      "imageUrl": "https://images.unsplash.com/photo-1622290291165-d341f1938b8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYWJ5JTIwc2hvd2VyfGVufDB8fHx8MTc2ODk4MTkzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby shower"
+    },
+    {
+      "id": "garba-1",
+      "description": "People dancing in traditional attire for Garba.",
+      "imageUrl": "https://images.unsplash.com/photo-1756483557756-1b40cb0421f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnYXJiYSUyMGRhbmNlfGVufDB8fHx8MTc2OTA1NzY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "garba dance"
+    },
+    {
+      "id": "wedding-2",
+      "description": "Close up of wedding rings.",
+      "imageUrl": "https://images.unsplash.com/photo-1606800052052-a08af7148866?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3ZWRkaW5nJTIwcmluZ3N8ZW58MHx8fHwxNzY4OTYyNjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding rings"
+    },
+    {
+      "id": "birthday-2",
+      "description": "Balloons and decorations for a birthday party.",
+      "imageUrl": "https://images.unsplash.com/photo-1531956531700-dc0ee0f1f9a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiaXJ0aGRheSUyMHBhcnR5fGVufDB8fHx8MTc2ODk4MTkzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "birthday party"
+    }
+  ]
 }
